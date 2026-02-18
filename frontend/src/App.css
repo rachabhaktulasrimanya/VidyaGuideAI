@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+
+  /* MAIN BACKGROUND IMAGE */
+  background: linear-gradient(
+      rgba(244,246,251,0.95),
+      rgba(244,246,251,0.95)
+    ),
+    url("https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1200");
+
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.nav h2 {
+  color: #4a63e7;
+}
+
+.nav button {
+  margin-left: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4a63e7;
+  color: white;
+  cursor: pointer;
+}
+
+.nav button:hover {
+  background: #364fc7;
+}
+
+/* HOME */
+.container {
+  text-align: center;
+  padding: 70px;
+
+  /* HERO BACKGROUND */
+  background: linear-gradient(
+      rgba(255,255,255,0.85),
+      rgba(255,255,255,0.85)
+    ),
+    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200");
+
+  background-size: cover;
+  border-radius: 15px;
+  margin: 40px;
+}
+
+.hero-img {
+  width: 220px;
+  margin-top: 20px;
+  animation: float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px);}
+  50% { transform: translateY(-12px);}
+  100% { transform: translateY(0px);}
+}
+
+/* CARD */
+.card {
+  background: linear-gradient(
+      rgba(255,255,255,0.95),
+      rgba(255,255,255,0.95)
+    ),
+    url("https://www.transparenttextures.com/patterns/cubes.png");
+
+  width: 55%;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* INPUTS */
+input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* BUTTONS */
+button {
+  padding: 12px 20px;
+  background: #4a63e7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* RESULT */
+pre {
+  text-align: left;
+  background: #f8f9fc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  max-height: 300px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
