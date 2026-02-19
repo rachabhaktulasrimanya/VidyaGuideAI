@@ -1,121 +1,154 @@
 body {
   margin: 0;
   font-family: "Poppins", sans-serif;
-
-  /* MAIN BACKGROUND IMAGE */
   background: linear-gradient(
-      rgba(244,246,251,0.95),
-      rgba(244,246,251,0.95)
+      rgba(20, 30, 60, 0.85),
+      rgba(20, 30, 60, 0.85)
     ),
-    url("https://images.unsplash.com/photo-1526378722484-bd91ca387e72?q=80&w=1200");
-
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1400");
   background-size: cover;
+  background-position: center;
   background-attachment: fixed;
+  color: white;
 }
 
 /* NAVBAR */
-.nav {
+.navbar {
   display: flex;
   justify-content: space-between;
   padding: 15px 40px;
-  background: white;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
 }
 
-.nav h2 {
-  color: #4a63e7;
-}
-
-.nav button {
-  margin-left: 8px;
-  padding: 10px 15px;
+.navbar button {
+  margin-left: 10px;
+  padding: 8px 15px;
   border: none;
   border-radius: 8px;
   background: #4a63e7;
   color: white;
   cursor: pointer;
+  transition: 0.3s;
 }
 
-.nav button:hover {
-  background: #364fc7;
+.navbar button:hover {
+  background: #6c83ff;
 }
 
-/* HOME */
-.container {
+/* HERO */
+.hero {
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   text-align: center;
-  padding: 70px;
-
-  /* HERO BACKGROUND */
-  background: linear-gradient(
-      rgba(255,255,255,0.85),
-      rgba(255,255,255,0.85)
-    ),
-    url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=1200");
-
-  background-size: cover;
-  border-radius: 15px;
-  margin: 40px;
 }
 
-.hero-img {
-  width: 220px;
-  margin-top: 20px;
-  animation: float 3s infinite ease-in-out;
+.hero-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(90deg, #ffffff, #9fb8ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
-@keyframes float {
-  0% { transform: translateY(0px);}
-  50% { transform: translateY(-12px);}
-  100% { transform: translateY(0px);}
+.hero-content p {
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+/* PREMIUM STATS SECTION */
+
+.stats-section {
+  width: 90%;
+  margin: -120px auto 100px auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 60px 40px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: 0.4s ease;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.stat-card:hover {
+  transform: translateY(-12px);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.stat-card h2 {
+  font-size: 60px;
+  margin: 0;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffb300, #ff6f00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat-card p {
+  margin-top: 15px;
+  font-size: 20px;
+  opacity: 0.9;
 }
 
 /* CARD */
 .card {
-  background: linear-gradient(
-      rgba(255,255,255,0.95),
-      rgba(255,255,255,0.95)
-    ),
-    url("https://www.transparenttextures.com/patterns/cubes.png");
-
-  width: 55%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  width: 60%;
   margin: 40px auto;
   padding: 30px;
-  border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border-radius: 20px;
   text-align: center;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4);
 }
 
-/* INPUTS */
+/* INPUT */
 input {
   width: 80%;
   padding: 12px;
-  margin: 10px 0;
-  border-radius: 6px;
-  border: 1px solid #ddd;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
 }
 
-/* BUTTONS */
+/* BUTTON */
 button {
-  padding: 12px 20px;
-  background: #4a63e7;
-  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
   border: none;
-  border-radius: 6px;
   cursor: pointer;
+  background: linear-gradient(135deg, #4a63e7, #6c83ff);
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
 }
 
 button:hover {
   opacity: 0.9;
+  transform: translateY(-2px);
 }
 
-/* RESULT */
-pre {
-  text-align: left;
-  background: #f8f9fc;
-  padding: 15px;
-  border-radius: 8px;
+/* OUTPUT */
+.output {
   margin-top: 20px;
-  max-height: 300px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 12px;
+  text-align: left;
+  white-space: pre-line;
+  max-height: 350px;
   overflow-y: auto;
-  white-space: pre-wrap;
+  line-height: 1.6;
 }
+
